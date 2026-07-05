@@ -1,2 +1,1 @@
-# magnetic-converter-cli
-CLI tool for converting magnetic field units (T, G, mT)
+# Magnetic Converter CLI\nConvert between common magnetic field units like teslas (T), gauss (G), and milliteslas (mT).\n\nUsage: `magnetic-converter <value> <from-unit> <to-unit>`\nExample: `magnetic-converter 1 T G`
